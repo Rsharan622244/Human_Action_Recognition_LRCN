@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.*
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Data files (VERY IMPORTANT for ML projects)
+data/
+dataset/
+datasets/
+*.csv
+*.xlsx
+*.mp4
+*.avi
+
+# Model files
+#*.h5 NO need to ignore .h5 files as it is < 100MB and can be tracked in GitHub
+*.hdf5
+*.keras
+*.pt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Output folders
+outputs/
+results/
+
+# Cache
+.cache/
+
+# Environment variables
+.env
+
+# Google Colab / Drive
+*.pickle
+*.pkl

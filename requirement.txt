@@ -1,0 +1,10 @@
+numpy
+matplotlib
+opencv-python
+scikit-learn
+tensorflow
+keras
+moviepy
+pafy
+yt-dlp
+ipython
